@@ -1,0 +1,27 @@
+{
+  "interactions": [],
+  "opportunities": [
+    {
+      "tweetId": "1980461212937891923",
+      "text": "RT @SerrDavee: When you begin making good money from web3 jobs - you’ll see more reasons to explore DeFi\n\nWhy? \n\nMoney is like a spirit wit…",
+      "authorId": "1281516039096774659",
+      "createdAt": "2025-10-21T02:28:43.000Z",
+      "keyword": "web3 jobs, blockchain hiring",
+      "analysis": {
+        "relevance": 4,
+        "type": null,
+        "keywords": [
+          "web3",
+          "defi"
+        ]
+      },
+      "url": "https://twitter.com/i/web/status/1980461212937891923"
+    }
+  ],
+  "apiUsage": {
+    "month": "2025-10",
+    "searchesUsed": 1,
+    "searchesRemaining": 99,
+    "lastReset": "2025-10-21T02:30:53.896Z"
+  }
+}
